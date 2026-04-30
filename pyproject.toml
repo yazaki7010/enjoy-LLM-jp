@@ -1,0 +1,15 @@
+[project]
+name = "enjoy-llm-jp"
+version = "0.1.0"
+description = "A small playground for llm-jp/llm-jp-4-8b-base"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.0.0",
+    "bitsandbytes>=0.45.0",
+    "protobuf>=5.28.0",
+    "safetensors>=0.4.5",
+    "sentencepiece>=0.2.0",
+    "torch>=2.5.0",
+    "transformers>=4.48.0",
+]
